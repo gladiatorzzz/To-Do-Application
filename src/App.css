@@ -1,0 +1,76 @@
+body {
+    background-color: hsl(0, 0%, 10%);
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+.App {
+    text-align: center;
+    margin-top: 80px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding:50px;
+}
+h2 {
+    font-size: 3.5rem;
+    color: white;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+input[type="text"] {
+    font-size: 1.4rem;
+    padding: 12px;
+    border: 2px solid #333;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 60%;
+    color: #333;
+}
+button {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 14px 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:first-of-type {
+    border-radius: 0 5px 5px 0;
+    background-color: hsl(125, 47%, 54%);
+    vertical-align: top;
+}
+.delete-btn {
+    background-color: hsl(10, 90%, 50%);
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 1rem;
+    margin-left: 10px;
+}
+.move-btn {
+    background-color: hsl(207, 90%, 64%);
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 1rem;
+    margin-left: 5px;
+}
+ol {
+    padding: 0;
+    margin-top: 30px;
+}
+li {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 15px;
+    background-color: hsl(0, 0%, 97%);
+    color: #333;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.text {
+    flex: 1;
+    text-align: left;
+}
